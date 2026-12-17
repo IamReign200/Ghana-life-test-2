@@ -1,0 +1,6 @@
+{
+  "name": "GHANA LIFE",
+  "description": "Real-time offline life simulation set across Accra, Ghana. Customize your character, navigate 23 Accra neighborhoods, manage MoMo and banking, build businesses, and live your Accra story in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
